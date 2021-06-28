@@ -1,4 +1,4 @@
-# Members of the Decryption Masters team
+# Decryption Masters Team
 
 * [Austin Chong](https://github.com/austinschong) 
 * [Rainier Javillo](https://github.com/rainllo) 
