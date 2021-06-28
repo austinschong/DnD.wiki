@@ -1,3 +1,9 @@
+# Security
+* Uses a secure login page that utilizes encryption to ensure that usernames and passwords get sent securely to the server
+* Web application checks permissions of users before allowing them to view certain pages or information
+> * Only the admin account can view the characters of all users, while mon-admin users can only view their own characters
+* Users are able to report any bugs and errors encountered through Github by opening a pull request. Errors are also automatically logged
+
 # Disclaimer
 All information is stored in local folders and the meteor Mongos databases. Any changes within the application are saved locally.
 
