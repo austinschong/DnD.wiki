@@ -5,7 +5,7 @@
 * [Landing page](#landing-page)
 * [Signup page](#signup-page)
 * [Login page](#login-page)
-* Create a Character page
+* [Character Creation page](#character-creation-page)
 * Character Menu page
 * Character Stats page
 * Edit Character page
@@ -31,3 +31,8 @@ Register an account using your email address and a secure password.
 
 Already have an account? Sign in here! Let's log-in using a default user: john@foo.com
 
+### Character Creation page
+
+[[https://github.com/austinschong/DnD/blob/master/doc/cnp-createchar-page.png|alt=createchar-page]]
+
+After logging in you can create a character by clicking **Create A New Character** in the Navbar. Add information such as an Image, Name, Race, Level and other stats. You must fill out all forms, or else the page will warn you that a character stat in missing. In the above example a _Name is required_ warning is being shown since the Name field has been left blank. After adding a name you can click **Submit** to complete character creation. 
