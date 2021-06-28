@@ -23,10 +23,10 @@ The first time you run the app, it will create some default users and data. Here
 ```
 meteor npm run start
 
-> meteor-application-template-react@ start C:\Users\Rainier\Documents\GitHub\DnD\app
+> meteor-application-template-react@ start C:\Users\John\Documents\GitHub\DnD\app
 > meteor --no-release-check --exclude-archs web.browser.legacy,web.cordova --settings ../config/settings.development.json
 
-[[[[[ C:\Users\Rainier\Documents\GitHub\DnD\app ]]]]]
+[[[[[ C:\Users\John\Documents\GitHub\DnD\app ]]]]]
 
 => Started proxy.
 => Started MongoDB.
