@@ -1,6 +1,6 @@
 # Create and Play Wiki
 
-[[https://github.com/austinschong/DnD/blob/master/doc/dnd-landing-page.png|alt=landing-page]]
+[[https://github.com/austinschong/DnD/blob/master/doc/cnp-landing-page.png|alt=landing-page]]
 
 ## About
 
