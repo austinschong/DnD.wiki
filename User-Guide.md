@@ -42,3 +42,9 @@ After logging in you can create a character by clicking **Create A New Character
 [[https://github.com/austinschong/DnD/blob/master/doc/cnp-menu-page.png|alt=menu-page]]
 
 You can view your created characters in the **Character Menu** tab. Here, we can see the _Dexter_ character we just created, as well as the default character _The Derp Knight_ that was initialized when installing the web application. 
+
+### Character Stats page
+
+[[https://github.com/austinschong/DnD/blob/master/doc/cnp-stats-page.png|alt=menu-page]]
+
+It can be a bit hard to read the detail list of your characters in the menu page, You can click the **View** button to be taken to a page that shows the stats of your characters in a neat, easy to read card format. 
