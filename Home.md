@@ -1,4 +1,4 @@
-# Decryption Masters Wiki
+# Create and Play Wiki
 
 [[https://github.com/austinschong/DnD/blob/master/doc/dnd-landing-page.png|alt=landing-page]]
 
